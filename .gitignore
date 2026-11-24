@@ -1,0 +1,25 @@
+# 从 Hugging Face 下载的权重和缓存
+/weights/*.safetensors
+/weights/*.ckpt
+/.cache/huggingface/
+
+# 仅随仓库提供以下三个示例音频
+/test_audio/*
+!/test_audio/SR/
+!/test_audio/TSE/
+/test_audio/SR/*
+/test_audio/TSE/*
+!/test_audio/SR/noisy.wav
+!/test_audio/TSE/noisy.wav
+!/test_audio/TSE/enroll.wav
+
+# 本地推理输出
+/outputs/
+
+# Python 缓存和可编辑安装生成的文件
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ModelScope 上传缓存
+/weights/.ms_upload_cache

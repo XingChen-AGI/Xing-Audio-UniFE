@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "resources": [
+    {
+      "corpus": "DEMAND",
+      "filename": "DKITCHEN_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/DKITCHEN_16k.zip/content",
+      "size": 110501049,
+      "checksum": "md5:7ffbf52d7f4699f96927846103dc8788"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "DLIVING_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/DLIVING_16k.zip/content",
+      "size": 80170627,
+      "checksum": "md5:46741384d9e434a0bd8b3ec1830b6052"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "DWASHING_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/DWASHING_16k.zip/content",
+      "size": 102343250,
+      "checksum": "md5:7e5ee9437ce9409c5f9a779b6212a240"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "NFIELD_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/NFIELD_16k.zip/content",
+      "size": 86536782,
+      "checksum": "md5:a740046c6f4e174e16f5d568aaec5024"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "NPARK_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/NPARK_16k.zip/content",
+      "size": 86029332,
+      "checksum": "md5:80f1385a34d7f1705758926b57f138ce"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "NRIVER_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/NRIVER_16k.zip/content",
+      "size": 98689565,
+      "checksum": "md5:54264db61d3fe073fb81f2e40e0d19b5"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "OHALLWAY_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/OHALLWAY_16k.zip/content",
+      "size": 77941854,
+      "checksum": "md5:fe918bbb0e63e73d09ba7f4843ef33f1"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "OMEETING_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/OMEETING_16k.zip/content",
+      "size": 82703355,
+      "checksum": "md5:62f7cfe7fe6d30b7d8a215fe37c2dfd2"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "OOFFICE_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/OOFFICE_16k.zip/content",
+      "size": 88995191,
+      "checksum": "md5:7b61cc2d182d5a654cb9c3101ddd4041"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "PCAFETER_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/PCAFETER_16k.zip/content",
+      "size": 107431494,
+      "checksum": "md5:99927d148128254141a9417d051510bb"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "PRESTO_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/PRESTO_16k.zip/content",
+      "size": 111292815,
+      "checksum": "md5:b98d2e6854eeebb397f29a8ad7457092"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "PSTATION_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/PSTATION_16k.zip/content",
+      "size": 119441094,
+      "checksum": "md5:d7448009f6c2aeb6ba570375df1750a3"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "SPSQUARE_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/SPSQUARE_16k.zip/content",
+      "size": 110928528,
+      "checksum": "md5:205d0e7b8fe74504a2f8d252fc414b9e"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "STRAFFIC_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/STRAFFIC_16k.zip/content",
+      "size": 118572691,
+      "checksum": "md5:2efa87262f272bbf9ba578088e81939c"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "TBUS_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/TBUS_16k.zip/content",
+      "size": 128916709,
+      "checksum": "md5:706b11b0d8504f9f3b3f3211e91b3863"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "TCAR_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/TCAR_16k.zip/content",
+      "size": 130045975,
+      "checksum": "md5:4d930012796bd298932245a26189f973"
+    },
+    {
+      "corpus": "DEMAND",
+      "filename": "TMETRO_16k.zip",
+      "format": "zip",
+      "url": "https://zenodo.org/api/records/1227121/files/TMETRO_16k.zip/content",
+      "size": 126589090,
+      "checksum": "md5:95daf4df678e13b120e14211e6d89571"
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "babble.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/babble.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 4647907
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "buccaneer1.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/buccaneer1.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 4312543
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "buccaneer2.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/buccaneer2.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 4377658
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "destroyerengine.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/destroyerengine.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 4653405
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "destroyerops.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/destroyerops.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 2084260
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "f16.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/f16.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 4622831
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "factory1.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/factory1.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 2833456
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "factory2.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/factory2.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 3426612
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "hfchannel.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/hfchannel.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 4311040
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "leopard.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/leopard.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 1798632
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "m109.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/m109.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 1874325
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "machinegun.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/machinegun.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 1248608
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "pink.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/pink.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 2839530
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "volvo.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/volvo.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 4559187
+    },
+    {
+      "corpus": "NoiseX92",
+      "filename": "white.mat",
+      "format": "mat",
+      "url": "https://spib.linse.ufsc.br/data/noise/white.mat",
+      "sample_rate": 19980,
+      "minimum_native_frames": 2129170
+    }
+  ]
+}

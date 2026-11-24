@@ -1,0 +1,31 @@
+{
+  "format_version": 2,
+  "files": {
+    "model.safetensors": {
+      "sha256": "4854e992638ea5440a6b4e8e5a745d31e3985c14e4680a39b4979b0e6e31aefd",
+      "bytes": 1785056168,
+      "tensor_count": 324
+    },
+    "extractor.safetensors": {
+      "sha256": "ed4520f38c103eb933aa6151a2818590710c5ad168a539d78cc9c3563acf4d9a",
+      "bytes": 222967160,
+      "tensor_count": 157
+    },
+    "codec.safetensors": {
+      "sha256": "540e70eb3f7846370fe4aa52b755b4db8abfaf002e991e25e6856aed129be8dd",
+      "bytes": 367525488,
+      "tensor_count": 187,
+      "license": "Apache-2.0"
+    },
+    "config.json": {
+      "sha256": "c3301d76523aacc01a5da228e93a8c2a9361b19312a3264a50b74eb9034bc7ab",
+      "bytes": 3654
+    },
+    "wavlm.safetensors": {
+      "sha256": "753a9beb3b3dcdc8455da2f32995142f116aff7f14269b843e768f9f4ac141e8",
+      "bytes": 377555896,
+      "tensor_count": 248,
+      "license": "CC-BY-SA-3.0"
+    }
+  }
+}

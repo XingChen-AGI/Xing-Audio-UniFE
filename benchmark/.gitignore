@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.cache/
+/work/
+/output/
+/.venv-eval/
+/dataset_paired/
+
+# 通过 Hugging Face 分发的评测音频
+/dataset/**/*.wav
+/dataset/**/*.flac
+
+# 下载脚本重建的模型子目录；保留 evaluation/models/models.json
+/evaluation/models/*/
+
+/dataset/PLC2022/*
+!/dataset/PLC2022/.gitkeep
+/dataset/PLC2024/*
+!/dataset/PLC2024/.gitkeep
+/dataset/WHAM/*
+!/dataset/WHAM/.gitkeep
+/dataset/WHAMR/*
+!/dataset/WHAMR/.gitkeep
+*.part
+*.tmp

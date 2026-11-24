@@ -1,0 +1,15 @@
+# Python 3.12+；PESQ 源码构建可能需要 C 编译器。
+numpy==2.4.6
+scipy==1.18.0
+soundfile==0.14.0
+pesq==0.0.4
+pystoi==0.4.1
+# 模型下载、WER、UTMOS、SpeechBERT-F1、LPS、Speaker-sim。
+# 评分使用已实测的 Linux / CUDA 12.6 组合；先按 README 从官方源安装。
+torch==2.12.1+cu126
+torchaudio==2.11.0+cu126
+transformers==5.19.0
+huggingface-hub==2.2.0
+onnxruntime==1.27.0
+phonemizer==3.3.0
+sentencepiece==0.2.0

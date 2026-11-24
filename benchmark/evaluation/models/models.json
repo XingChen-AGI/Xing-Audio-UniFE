@@ -1,0 +1,9 @@
+{
+  "whisper": "whisper",
+  "speechbert": "speechbert",
+  "lps": "lps",
+  "speaker": "speaker",
+  "dnsmos": "dnsmos/sig_bak_ovr.onnx",
+  "utmos_checkpoint": "utmos/utmos22_strong_step7459_v1.pt",
+  "utmos_source": "utmos/source"
+}

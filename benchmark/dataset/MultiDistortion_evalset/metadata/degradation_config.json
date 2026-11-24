@@ -1,0 +1,123 @@
+{
+  "schema_version": 3,
+  "sample_rate": 16000,
+  "seed": 20261102,
+  "noisy_subtype": "PCM_16",
+  "noise_corpora": [
+    "DEMAND",
+    "WHAM",
+    "NoiseX92"
+  ],
+  "conditions": [
+    "denoising",
+    "dereverberation",
+    "interference",
+    "bandwidth_limitation",
+    "clipping",
+    "packet_loss",
+    "combined"
+  ],
+  "snr_db": [
+    -5.0,
+    15.0
+  ],
+  "sir_db": [
+    15.0,
+    25.0
+  ],
+  "bandwidth_sample_rates": [
+    4000,
+    8000
+  ],
+  "bandwidth_resampler": "soxr_hq",
+  "clipping_min_quantile": [
+    0.0,
+    0.1
+  ],
+  "clipping_max_quantile": [
+    0.9,
+    1.0
+  ],
+  "packet_loss_rate": [
+    0.05,
+    0.25
+  ],
+  "packet_duration_ms": 20,
+  "max_continuous_packet_loss": 10,
+  "combined_post_steps": [
+    "bandwidth_limitation",
+    "clipping",
+    "packet_loss"
+  ],
+  "rir_policy": "schroeder_peak_start_global_abs_peak",
+  "target_policy": "condition_dependent_dry_or_peak_early",
+  "clean_preprocessing": {
+    "family": "butterworth",
+    "order": 2,
+    "cutoff_hz": 70.0,
+    "passes": 1,
+    "implementation": "scipy.signal.sosfilt",
+    "initial_state": "sosfilt_zi_times_first_sample",
+    "compute_dtype": "float64",
+    "output_subtype": "PCM_16",
+    "sos_coefficients": [
+      [
+        0.9807500622457402,
+        -1.9615001244914805,
+        0.9807500622457402,
+        1.0,
+        -1.961129530052878,
+        0.9618707189300826
+      ]
+    ]
+  },
+  "clean_subtype": "PCM_16",
+  "asset_subtype": "PCM_16",
+  "output_policy": {
+    "subtype": "PCM_16",
+    "peak_normalization_threshold": 1.0,
+    "normalized_peak": 0.8,
+    "quantization": "round_to_nearest_even_then_int16"
+  },
+  "target_policies": {
+    "denoising": "pcm16_highpass_clean_reference",
+    "dereverberation": "peak_start_5ms_rir_reference",
+    "interference": "pcm16_highpass_clean_reference",
+    "bandwidth_limitation": "pcm16_highpass_clean_reference",
+    "clipping": "pcm16_highpass_clean_reference",
+    "packet_loss": "pcm16_highpass_clean_reference",
+    "combined": "peak_start_5ms_rir_reference"
+  },
+  "rir_normalization": {
+    "sample_rate": 16000,
+    "head_energy_ratio": 1e-06,
+    "tail_energy_db": -50,
+    "pre_onset_ms": 1,
+    "tail_guard_ms": 5,
+    "minimum_duration_ms": 50,
+    "peak_amplitude": 0.8
+  },
+  "target_after_peak_ms": 5.0,
+  "random_head_crop": false,
+  "rir_balance": {
+    "unit": "reverberation_example",
+    "seed": 20261104,
+    "total_counts": {
+      "simulated": 125,
+      "measured": 125
+    },
+    "condition_counts": {
+      "dereverberation": {
+        "simulated": 63,
+        "measured": 62
+      },
+      "combined": {
+        "simulated": 62,
+        "measured": 63
+      }
+    },
+    "paired_conditions_complementary": true,
+    "measured_test_manifest_sha256": "881ce83b4da4b8761ab26cca355473b7908ba27c83f5d10b7a9491fb409c992f"
+  },
+  "rir_start_policy": "absolute_peak_inclusive"
+}
