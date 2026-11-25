@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2610.29164"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="Paper"></a>
-  <a href="https://huggingface.co/XingChen-AGI/UniFE/tree/main"><img src="https://img.shields.io/badge/Hugging%20Face-Weights-goldenrod" alt="Model weights"></a>
+  <a href="https://huggingface.co/XingChen-AGI/Xing-Audio-UniFE/tree/main"><img src="https://img.shields.io/badge/Hugging%20Face-Weights-goldenrod" alt="Model weights"></a>
   <a href="https://www.modelscope.cn/models/XingChen-AGI/Xing-Audio-UniFE"><img src="https://img.shields.io/badge/ModelScope-Weights-624AFF" alt="Model weights on ModelScope"></a>
   <a href="THIRD_PARTY_NOTICES.md"><img src="https://img.shields.io/badge/Third--party-Notices-007EC6.svg" alt="Third-party notices"></a>
 </p>
@@ -56,7 +56,7 @@ Activate your Python environment and run the commands for either platform from t
 ```bash
 python -m pip install -U huggingface_hub
 
-hf download XingChen-AGI/UniFE \
+hf download XingChen-AGI/Xing-Audio-UniFE \
     weights/model.safetensors weights/extractor.safetensors \
     weights/wavlm.safetensors weights/codec.safetensors --local-dir .
 ```
@@ -77,7 +77,7 @@ Download the four weight files from either platform below and save them to your 
 
 | Platform | Link |
 | --- | --- |
-| Hugging Face | [Weights directory](https://huggingface.co/XingChen-AGI/UniFE/tree/main/weights) |
+| Hugging Face | [Weights directory](https://huggingface.co/XingChen-AGI/Xing-Audio-UniFE/tree/main/weights) |
 | ModelScope | [Model page](https://www.modelscope.cn/models/XingChen-AGI/Xing-Audio-UniFE) |
 
 See [weights/manifest.json](weights/manifest.json) for file sizes and SHA-256 checksums. Once the files are in place, inference can run offline.

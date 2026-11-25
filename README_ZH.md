@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2610.29164"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="论文"></a>
-  <a href="https://huggingface.co/XingChen-AGI/UniFE/tree/main"><img src="https://img.shields.io/badge/Hugging%20Face-Weights-goldenrod" alt="模型权重"></a>
+  <a href="https://huggingface.co/XingChen-AGI/Xing-Audio-UniFE/tree/main"><img src="https://img.shields.io/badge/Hugging%20Face-Weights-goldenrod" alt="模型权重"></a>
   <a href="https://www.modelscope.cn/models/XingChen-AGI/Xing-Audio-UniFE"><img src="https://img.shields.io/badge/ModelScope-Weights-624AFF" alt="魔搭模型权重"></a>
   <a href="THIRD_PARTY_NOTICES.md"><img src="https://img.shields.io/badge/Third--party-Notices-007EC6.svg" alt="第三方声明"></a>
 </p>
@@ -56,7 +56,7 @@ GitHub 仓库提供推理代码和模型配置。SR 和 TSE 共用以下四份�
 ```bash
 python -m pip install -U huggingface_hub
 
-hf download XingChen-AGI/UniFE \
+hf download XingChen-AGI/Xing-Audio-UniFE \
     weights/model.safetensors weights/extractor.safetensors \
     weights/wavlm.safetensors weights/codec.safetensors --local-dir .
 ```
@@ -77,7 +77,7 @@ modelscope download --model XingChen-AGI/Xing-Audio-UniFE --revision master \
 
 | 平台 | 链接 |
 | --- | --- |
-| Hugging Face | [权重目录](https://huggingface.co/XingChen-AGI/UniFE/tree/main/weights) |
+| Hugging Face | [权重目录](https://huggingface.co/XingChen-AGI/Xing-Audio-UniFE/tree/main/weights) |
 | ModelScope（魔搭） | [模型页](https://www.modelscope.cn/models/XingChen-AGI/Xing-Audio-UniFE) |
 
 权重大小和 SHA-256 校验值见 [weights/manifest.json](weights/manifest.json)。文件准备完成后可离线推理。

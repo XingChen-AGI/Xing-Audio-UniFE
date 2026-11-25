@@ -1,6 +1,6 @@
 # 语音恢复与目标说话人提取 Benchmark
 
-简体中文 · [English](README.md) · [Hugging Face 数据集](https://huggingface.co/datasets/XingChen-AGI/UniFE_benchmark)
+简体中文 · [English](README.md) · [Hugging Face 数据集](https://huggingface.co/datasets/XingChen-AGI/Xing-Audio-UniFE_benchmark)
 
 本 benchmark 面向语音降噪、语音恢复与目标说话人提取，提供固定测试输入、目标说话人参考语音和统一评分脚本，
 支持在相同数据与指标口径下比较模型表现。
@@ -105,16 +105,16 @@ python evaluation/download_models.py
 
 ### 下载评测音频
 
-固定评测音频、目标说话人参考语音及 MultiDistortion 构建素材通过 Hugging Face 分发。[UniFE_benchmark 数据集][hf-audio]
+固定评测音频、目标说话人参考语音及 MultiDistortion 构建素材通过 Hugging Face 分发。[Xing-Audio-UniFE_benchmark 数据集][hf-audio]
 
-[hf-audio]: https://huggingface.co/datasets/XingChen-AGI/UniFE_benchmark
-[hf-audio-files]: https://huggingface.co/datasets/XingChen-AGI/UniFE_benchmark/tree/main
+[hf-audio]: https://huggingface.co/datasets/XingChen-AGI/Xing-Audio-UniFE_benchmark
+[hf-audio-files]: https://huggingface.co/datasets/XingChen-AGI/Xing-Audio-UniFE_benchmark/tree/main
 
 在包含 `inference.py` 的 `UniFE/` 目录执行以下命令。下载会保留 Hugging Face 上的路径，音频直接保存到 `benchmark/dataset/`。手动下载时也请保留相同的目录结构。[数据集文件列表][hf-audio-files]
 
 ```bash
 conda activate unife-benchmark
-HF_AUDIO_REPO='XingChen-AGI/UniFE_benchmark'
+HF_AUDIO_REPO='XingChen-AGI/Xing-Audio-UniFE_benchmark'
 HF_AUDIO_ROOT='benchmark/dataset'
 
 hf download "$HF_AUDIO_REPO" --repo-type dataset --local-dir . \

@@ -1,6 +1,6 @@
 # Speech Restoration and Target Speaker Extraction Benchmark
 
-English · [简体中文](README_ZH.md) · [Hugging Face dataset](https://huggingface.co/datasets/XingChen-AGI/UniFE_benchmark)
+English · [简体中文](README_ZH.md) · [Hugging Face dataset](https://huggingface.co/datasets/XingChen-AGI/Xing-Audio-UniFE_benchmark)
 
 This benchmark evaluates speech denoising, speech restoration, and target speaker extraction
 using fixed test inputs, target-speaker enrollment audio, and a shared scoring pipeline.
@@ -120,16 +120,16 @@ The model subdirectories are not bundled with the GitHub repository, and the scr
 
 ### Download evaluation audio
 
-Hugging Face hosts the fixed evaluation audio, target-speaker reference recordings, and MultiDistortion build materials. [UniFE_benchmark dataset][hf-audio]
+Hugging Face hosts the fixed evaluation audio, target-speaker reference recordings, and MultiDistortion build materials. [Xing-Audio-UniFE_benchmark dataset][hf-audio]
 
-[hf-audio]: https://huggingface.co/datasets/XingChen-AGI/UniFE_benchmark
-[hf-audio-files]: https://huggingface.co/datasets/XingChen-AGI/UniFE_benchmark/tree/main
+[hf-audio]: https://huggingface.co/datasets/XingChen-AGI/Xing-Audio-UniFE_benchmark
+[hf-audio-files]: https://huggingface.co/datasets/XingChen-AGI/Xing-Audio-UniFE_benchmark/tree/main
 
 Run the following commands from `UniFE/`, the parent directory of `benchmark/` that contains `inference.py`. The download preserves the Hub paths and saves the audio directly to `benchmark/dataset/`. For manual downloads, preserve the same directory structure. [Dataset file list][hf-audio-files]
 
 ```bash
 conda activate unife-benchmark
-HF_AUDIO_REPO='XingChen-AGI/UniFE_benchmark'
+HF_AUDIO_REPO='XingChen-AGI/Xing-Audio-UniFE_benchmark'
 HF_AUDIO_ROOT='benchmark/dataset'
 
 hf download "$HF_AUDIO_REPO" --repo-type dataset --local-dir . \
